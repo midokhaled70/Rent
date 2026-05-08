@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>نظام تأجير الشقق والفنادق</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Tahoma;
+    }
+
+    body{
+      background:#f1f5f9;
+      padding:20px;
+    }
+
+    .header{
+      background:#0f172a;
+      color:white;
+      padding:20px;
+      border-radius:15px;
+      margin-bottom:20px;
+      text-align:center;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .header h1{
+      margin-bottom:10px;
+      font-size:32px;
+    }
+
+    .container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .image{
+      height:220px;
+      background-size:cover;
+      background-position:center;
+    }
+
+    .content{
+      padding:20px;
+    }
+
+    .title{
+      font-size:24px;
+      margin-bottom:10px;
+      color:#0f172a;
+    }
+
+    .details{
+      color:#555;
+      line-height:1.8;
+      margin-bottom:15px;
+    }
+
+    .price{
+      font-size:22px;
+      color:#16a34a;
+      font-weight:bold;
+      margin-bottom:15px;
+    }
+
+    .status{
+      display:inline-block;
+      padding:8px 15px;
+      border-radius:10px;
+      color:white;
+      font-weight:bold;
+      margin-bottom:10px;
+    }
+
+    .available{
+      background:#16a34a;
+    }
+
+    .booked{
+      background:#dc2626;
+    }
+
+    .expire{
+      margin-top:10px;
+      color:#0f172a;
+      font-weight:bold;
+    }
+
+    .btn{
+      width:100%;
+      padding:12px;
+      border:none;
+      background:#2563eb;
+      color:white;
+      font-size:18px;
+      border-radius:10px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#1d4ed8;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="header">
+    <h1>🏨 نظام تأجير الشقق والفنادق</h1>
+    <p>إدارة الحجوزات والأسعار وتاريخ انتهاء الإقامة</p>
+  </div>
+
+  <div class="container">
+
+    <!-- كارت 1 -->
+    <div class="card">
+      <div class="image" style="background-image:url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85');"></div>
+
+      <div class="content">
+        <h2 class="title">شقة فاخرة</h2>
+
+        <div class="details">
+          📍 القاهرة الجديدة <br>
+          🛏️ 3 غرف + 2 حمام <br>
+          📶 واي فاي مجاني <br>
+          ❄️ تكييف كامل
+        </div>
+
+        <div class="price">
+          2500 جنيه / الليلة
+        </div>
+
+        <div class="status available">
+          متاحة
+        </div>
+
+        <div class="expire">
+          انتهاء الحجز: 15 / 5 / 2026
+        </div>
+
+        <br>
+
+        <button class="btn">عرض التفاصيل</button>
+      </div>
+    </div>
+
+    <!-- كارت 2 -->
+    <div class="card">
+      <div class="image" style="background-image:url('https://images.unsplash.com/photo-1566073771259-6a8506099945');"></div>
+
+      <div class="content">
+        <h2 class="title">غرفة فندقية VIP</h2>
+
+        <div class="details">
+          📍 الإسكندرية <br>
+          🛏️ سرير كينج <br>
+          🍽️ إفطار مجاني <br>
+          🌊 إطلالة بحر
+        </div>
+
+        <div class="price">
+          4200 جنيه / الليلة
+        </div>
+
+        <div class="status booked">
+          محجوزة
+        </div>
+
+        <div class="expire">
+          انتهاء الحجز: 20 / 5 / 2026
+        </div>
+
+        <br>
+
+        <button class="btn">عرض التفاصيل</button>
+      </div>
+    </div>
+
+    <!-- كارت 3 -->
+    <div class="card">
+      <div class="image" style="background-image:url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267');"></div>
+
+      <div class="content">
+        <h2 class="title">استوديو مودرن</h2>
+
+        <div class="details">
+          📍 المنصورة <br>
+          🛏️ غرفة واحدة <br>
+          🚿 حمام خاص <br>
+          🅿️ جراج مجاني
+        </div>
+
+        <div class="price">
+          1800 جنيه / الليلة
+        </div>
+
+        <div class="status available">
+          متاحة
+        </div>
+
+        <div class="expire">
+          انتهاء الحجز: 10 / 5 / 2026
+        </div>
+
+        <br>
+
+        <button class="btn">عرض التفاصيل</button>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
